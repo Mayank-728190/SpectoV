@@ -1,0 +1,195 @@
+{
+  "scope": "Local labeled diagnostic fixtures; not a held-out accuracy or LLM benchmark",
+  "dataset_sha256": "f73264cadcca21e5db9b514544242f6b22d113fb0ada07224dd4210af7db5a1e",
+  "source_sha256": "ae4b88f06dcc4700008077720d70cb34fa69894dd54b4f90a60dddc3eeb7affc",
+  "generated_at": "2026-11-24T15:45:32.822973+00:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "mode": "FAST",
+  "scoring": "Whole answer equals target quote AND correct source document, or explicit abstention without citations for unsupported queries.",
+  "summary": {
+    "correct": 16,
+    "examples": 16,
+    "median_ms": 98.05905004031956,
+    "p95_ms": 176.85639997944236,
+    "escalated": 4
+  },
+  "rows": [
+    {
+      "case_id": "launch-city",
+      "category": "single",
+      "status": "completed",
+      "correct": true,
+      "answer": "NeuroRoute launch city is Pune.",
+      "wall_latency_ms": 121.22660013847053,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "keycard",
+      "category": "single",
+      "status": "completed",
+      "correct": true,
+      "answer": "The keycard desk is in room 4.",
+      "wall_latency_ms": 94.25300010479987,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "break",
+      "category": "single",
+      "status": "completed",
+      "correct": true,
+      "answer": "Break duration is ten minutes.",
+      "wall_latency_ms": 97.47899998910725,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "timezone",
+      "category": "single",
+      "status": "completed",
+      "correct": true,
+      "answer": "Report timezone: UTC.",
+      "wall_latency_ms": 89.09170003607869,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "east-wing",
+      "category": "extract",
+      "status": "completed",
+      "correct": true,
+      "answer": "The east wing entrance is on Elm Street.",
+      "wall_latency_ms": 106.42550000920892,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "rotation",
+      "category": "extract",
+      "status": "completed",
+      "correct": true,
+      "answer": "Archive rotation interval is 14 days.",
+      "wall_latency_ms": 86.72639983706176,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "locker",
+      "category": "extract",
+      "status": "completed",
+      "correct": true,
+      "answer": "Yellow locker number is 12.",
+      "wall_latency_ms": 84.0104001108557,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "budget",
+      "category": "extract",
+      "status": "completed",
+      "correct": true,
+      "answer": "The festival budget is 400 credits.",
+      "wall_latency_ms": 103.05820009671152,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "plant",
+      "category": "distractor",
+      "status": "completed",
+      "correct": true,
+      "answer": "Fern watering day is Friday.",
+      "wall_latency_ms": 160.91779991984367,
+      "components": 7,
+      "attempts": 2,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "port",
+      "category": "distractor",
+      "status": "completed",
+      "correct": true,
+      "answer": "Platform 3 handles the north shuttle.",
+      "wall_latency_ms": 157.58379991166294,
+      "components": 7,
+      "attempts": 2,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "paper",
+      "category": "distractor",
+      "status": "completed",
+      "correct": true,
+      "answer": "The library atlas shelf is upstairs.",
+      "wall_latency_ms": 167.65870014205575,
+      "components": 7,
+      "attempts": 2,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "multisource",
+      "category": "distractor",
+      "status": "completed",
+      "correct": true,
+      "answer": "The ruby badge expiry month is October.",
+      "wall_latency_ms": 176.85639997944236,
+      "components": 7,
+      "attempts": 2,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "no-signal",
+      "category": "unsupported",
+      "status": "abstained",
+      "correct": true,
+      "answer": "Abstained: the available evidence does not support a verified answer.",
+      "wall_latency_ms": 98.63910009153187,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "missing-entity",
+      "category": "unsupported",
+      "status": "abstained",
+      "correct": true,
+      "answer": "Abstained: the available evidence does not support a verified answer.",
+      "wall_latency_ms": 95.32309998758137,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "wrong-place",
+      "category": "unsupported",
+      "status": "abstained",
+      "correct": true,
+      "answer": "Abstained: the available evidence does not support a verified answer.",
+      "wall_latency_ms": 88.14330003224313,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    },
+    {
+      "case_id": "question-echo",
+      "category": "unsupported",
+      "status": "abstained",
+      "correct": true,
+      "answer": "Abstained: the available evidence does not support a verified answer.",
+      "wall_latency_ms": 89.06659996137023,
+      "components": 3,
+      "attempts": 1,
+      "policy": "evidence-routing-v2"
+    }
+  ]
+}

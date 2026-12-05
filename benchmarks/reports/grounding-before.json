@@ -1,0 +1,195 @@
+{
+  "scope": "Local labeled diagnostic fixtures; not a held-out accuracy or LLM benchmark",
+  "dataset_sha256": "f73264cadcca21e5db9b514544242f6b22d113fb0ada07224dd4210af7db5a1e",
+  "source_sha256": "59b11fe45bf29ce3da985fc3ef82cecc9f435224811acb9e0ccc886106674bbe",
+  "generated_at": "2026-11-24T15:31:40.801795+00:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "mode": "FAST",
+  "scoring": "Whole answer equals target quote AND correct source document, or explicit abstention without citations for unsupported queries.",
+  "summary": {
+    "correct": 6,
+    "examples": 16,
+    "median_ms": 111.54255003202707,
+    "p95_ms": 223.64050010219216,
+    "escalated": 5
+  },
+  "rows": [
+    {
+      "case_id": "launch-city",
+      "category": "single",
+      "status": "completed",
+      "correct": true,
+      "answer": "NeuroRoute launch city is Pune.",
+      "wall_latency_ms": 133.86250007897615,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "keycard",
+      "category": "single",
+      "status": "abstained",
+      "correct": false,
+      "answer": "Abstained: insufficient validated evidence within available capabilities and budget.",
+      "wall_latency_ms": 163.67350006476045,
+      "components": 6,
+      "attempts": 2,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "break",
+      "category": "single",
+      "status": "completed",
+      "correct": true,
+      "answer": "Break duration is ten minutes.",
+      "wall_latency_ms": 107.59539995342493,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "timezone",
+      "category": "single",
+      "status": "completed",
+      "correct": true,
+      "answer": "Report timezone: UTC.",
+      "wall_latency_ms": 113.47689991816878,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "east-wing",
+      "category": "extract",
+      "status": "abstained",
+      "correct": false,
+      "answer": "Abstained: insufficient validated evidence within available capabilities and budget.",
+      "wall_latency_ms": 223.64050010219216,
+      "components": 6,
+      "attempts": 2,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "rotation",
+      "category": "extract",
+      "status": "completed",
+      "correct": false,
+      "answer": "Most reports are weekly. Archive rotation interval is 14 days. Keep final copies.",
+      "wall_latency_ms": 83.26589991338551,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "locker",
+      "category": "extract",
+      "status": "completed",
+      "correct": false,
+      "answer": "Red locker number is 90.\nYellow locker number is 12.\nGreen locker number is 14.",
+      "wall_latency_ms": 92.7173001691699,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "budget",
+      "category": "extract",
+      "status": "completed",
+      "correct": false,
+      "answer": "Festival tickets are numbered. The festival budget is 400 credits.",
+      "wall_latency_ms": 94.55340006388724,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "plant",
+      "category": "distractor",
+      "status": "abstained",
+      "correct": false,
+      "answer": "Abstained: insufficient validated evidence within available capabilities and budget.",
+      "wall_latency_ms": 188.70380008593202,
+      "components": 6,
+      "attempts": 2,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "port",
+      "category": "distractor",
+      "status": "abstained",
+      "correct": false,
+      "answer": "Abstained: insufficient validated evidence within available capabilities and budget.",
+      "wall_latency_ms": 172.47210000641644,
+      "components": 6,
+      "attempts": 2,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "paper",
+      "category": "distractor",
+      "status": "completed",
+      "correct": true,
+      "answer": "The library atlas shelf is upstairs.",
+      "wall_latency_ms": 92.34869992360473,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "multisource",
+      "category": "distractor",
+      "status": "completed",
+      "correct": true,
+      "answer": "The ruby badge expiry month is October.",
+      "wall_latency_ms": 103.89199992641807,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "no-signal",
+      "category": "unsupported",
+      "status": "abstained",
+      "correct": true,
+      "answer": "Abstained: insufficient validated evidence within available capabilities and budget.",
+      "wall_latency_ms": 202.60660001076758,
+      "components": 6,
+      "attempts": 2,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "missing-entity",
+      "category": "unsupported",
+      "status": "completed",
+      "correct": false,
+      "answer": "Bronze cabinet key is at reception. Silver paint is stored upstairs.",
+      "wall_latency_ms": 100.12520011514425,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "wrong-place",
+      "category": "unsupported",
+      "status": "completed",
+      "correct": false,
+      "answer": "The museum is closed Tuesdays. The highway bridge toll is five dollars.",
+      "wall_latency_ms": 109.60820014588535,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    },
+    {
+      "case_id": "question-echo",
+      "category": "unsupported",
+      "status": "completed",
+      "correct": false,
+      "answer": "Where is the atlas kiosk?\nNo entry has been supplied.",
+      "wall_latency_ms": 137.0500000193715,
+      "components": 3,
+      "attempts": 1,
+      "policy": "bounded-search-v1"
+    }
+  ]
+}

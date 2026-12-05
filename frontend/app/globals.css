@@ -1,0 +1,351 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+:root {
+  color-scheme: dark;
+  --background: #080d16;
+  --line: #243044;
+  --muted: #91a0b5;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--background);
+  color: #e4eaf4;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button {
+  transition: background 0.15s;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #56dbc2;
+  outline-offset: 3px;
+}
+textarea,
+input,
+select {
+  background: #0b1320;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px;
+  color: #e4eaf4;
+}
+textarea {
+  resize: vertical;
+  width: 100%;
+}
+small,
+.muted {
+  color: var(--muted);
+}
+.shell {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  min-height: 100vh;
+}
+.sidebar {
+  border-right: 1px solid var(--line);
+  padding: 30px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.brand {
+  font-size: 24px;
+  font-weight: 750;
+  letter-spacing: -1px;
+  margin-bottom: 6px;
+}
+.brand span {
+  color: #56dbc2;
+}
+.nav {
+  border: 0;
+  border-radius: 7px;
+  padding: 13px 14px;
+  background: transparent;
+  color: #91a0b5;
+  text-align: left;
+}
+.nav.active,
+.nav:hover {
+  background: #15293a;
+  color: #6debd0;
+}
+main {
+  padding: 30px 36px;
+  min-width: 0;
+  max-width: 1700px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+h1 {
+  font-size: 27px;
+  letter-spacing: -0.6px;
+  margin: 8px 0;
+}
+h2 {
+  font-size: 16px;
+  margin: 0 0 16px;
+}
+h3 {
+  font-size: 14px;
+}
+.eyebrow {
+  text-transform: uppercase;
+  color: #6debd0;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+.badge {
+  display: inline-block;
+  border: 1px solid #275346;
+  color: #72e5c1;
+  background: #102c26;
+  padding: 6px 10px;
+  border-radius: 30px;
+  font-size: 11px;
+}
+.notice {
+  border: 1px solid #514624;
+  color: #ddc783;
+  background: #211d15;
+  padding: 12px 16px;
+  border-radius: 9px;
+  margin-bottom: 22px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.panel {
+  background: #101824;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.pad {
+  padding: 22px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.85fr) minmax(400px, 1.4fr);
+  gap: 20px;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.between {
+  justify-content: space-between;
+}
+.mode {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: #91a0b5;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 11px;
+}
+.mode.selected {
+  background: #1a3e3d;
+  border-color: #448a7e;
+  color: #84f2d8;
+}
+.primary {
+  background: #63dfbd;
+  color: #08221c;
+  border: none;
+  border-radius: 7px;
+  padding: 11px 18px;
+  font-weight: bold;
+}
+.secondary {
+  border: 1px solid var(--line);
+  background: #172333;
+  color: #c1d2e5;
+  border-radius: 6px;
+  padding: 9px 12px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.stat {
+  background: #101824;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px;
+}
+.stat strong {
+  display: block;
+  font-size: 24px;
+  font-weight: 500;
+  margin-top: 12px;
+}
+.answer {
+  white-space: pre-wrap;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.graph {
+  height: 340px;
+  background: #0a121e;
+}
+.react-flow__node-default {
+  background: #132c32 !important;
+  border: 1px solid #347d73 !important;
+  color: #d9fff3 !important;
+  border-radius: 9px !important;
+  font-size: 11px !important;
+  width: 160px !important;
+}
+/* Status is both text and color, so the trace remains legible without color. */
+.react-flow__node.status-failed,
+.react-flow__node.status-cancelled {
+  border-color: #ee9898 !important;
+}
+.react-flow__node.status-running {
+  border-color: #f4c676 !important;
+}
+.react-flow__node.status-planned,
+.react-flow__node.status-pending {
+  border-style: dashed !important;
+}
+.table-scroll {
+  overflow-x: auto;
+}
+.hash {
+  font-family: monospace;
+  overflow-wrap: anywhere;
+}
+details {
+  margin: 0.8rem 0;
+}
+summary {
+  cursor: pointer;
+  padding: 0.25rem 0;
+}
+.react-flow__edge-path {
+  stroke: #478d81 !important;
+  stroke-width: 2 !important;
+}
+.react-flow__controls button {
+  background: #172333 !important;
+  fill: #ddd !important;
+  border-color: #344255 !important;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 12px;
+}
+th {
+  color: #8494ab;
+  font-weight: normal;
+}
+td,
+th {
+  padding: 12px 10px;
+  border-bottom: 1px solid #243044;
+}
+pre {
+  font-size: 11px;
+  max-height: 300px;
+  overflow: auto;
+  color: #a7c5db;
+}
+.error {
+  color: #ff9b9b;
+  border: 1px solid #663c40;
+  background: #2c1c24;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+.event {
+  padding: 9px 0;
+  border-bottom: 1px solid #202c3b;
+  display: flex;
+  gap: 14px;
+  font: 11px monospace;
+}
+label {
+  color: #a0b1c7;
+  font-size: 12px;
+}
+footer {
+  color: #74859e;
+  font-size: 11px;
+  margin-top: 24px;
+}
+@media (max-width: 1100px) {
+  .shell {
+    grid-template-columns: 180px 1fr;
+  }
+  main {
+    padding: 24px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 650px) {
+  .shell {
+    display: block;
+  }
+  .sidebar {
+    padding: 15px;
+    border-right: 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .brand {
+    width: 100%;
+  }
+  .nav {
+    padding: 7px;
+    font-size: 11px;
+  }
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  header {
+    align-items: start;
+  }
+  main {
+    padding: 18px;
+  }
+}

@@ -1,0 +1,24 @@
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+node_modules/
+.next/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.db
+*.db-*
+.coverage
+htmlcov/
+.DS_Store
+*.egg-info/
+# Original personal hackathon attachments
+/SNH-*.pdf
+/WhatsApp Image*.jpeg

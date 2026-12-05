@@ -1,0 +1,16 @@
+{"id":"launch-city","kind":"single","query":"NeuroRoute launch city","docs":["NeuroRoute launch city is Pune."],"source":0,"quote":"NeuroRoute launch city is Pune."}
+{"id":"keycard","kind":"single","query":"Where is the keycard desk?","docs":["The keycard desk is in room 4."],"source":0,"quote":"The keycard desk is in room 4."}
+{"id":"break","kind":"single","query":"Break duration minutes","docs":["Break duration is ten minutes."],"source":0,"quote":"Break duration is ten minutes."}
+{"id":"timezone","kind":"single","query":"Report timezone","docs":["Report timezone: UTC."],"source":0,"quote":"Report timezone: UTC."}
+{"id":"east-wing","kind":"extract","query":"Where is the east wing entrance?","docs":["The west wing is closed. The east wing entrance is on Elm Street. Deliveries use the rear door."],"source":0,"quote":"The east wing entrance is on Elm Street."}
+{"id":"rotation","kind":"extract","query":"Archive rotation interval","docs":["Most reports are weekly. Archive rotation interval is 14 days. Keep final copies."],"source":0,"quote":"Archive rotation interval is 14 days."}
+{"id":"locker","kind":"extract","query":"Yellow locker number","docs":["Red locker number is 90.\nYellow locker number is 12.\nGreen locker number is 14."],"source":0,"quote":"Yellow locker number is 12."}
+{"id":"budget","kind":"extract","query":"Festival budget","docs":["Festival tickets are numbered. The festival budget is 400 credits."],"source":0,"quote":"The festival budget is 400 credits."}
+{"id":"plant","kind":"distractor","query":"When is the fern watering day?","docs":["The fern grows in shade. Watering day for the cactus is Monday.","Fern watering day is Friday."],"source":1,"quote":"Fern watering day is Friday."}
+{"id":"port","kind":"distractor","query":"Which platform handles the north shuttle?","docs":["The north garage has no platform. The east terminal handles the shuttle.","Platform 3 handles the north shuttle."],"source":1,"quote":"Platform 3 handles the north shuttle."}
+{"id":"paper","kind":"distractor","query":"Library atlas shelf","docs":["The library sells postcards. An atlas is heavy. One shelf holds puzzles.","The library atlas shelf is upstairs."],"source":1,"quote":"The library atlas shelf is upstairs."}
+{"id":"multisource","kind":"distractor","query":"Ruby badge expiry month","docs":["Ruby paint is available. The badge rack is full. Expiry month for the pass is June.","The ruby badge expiry month is October."],"source":1,"quote":"The ruby badge expiry month is October."}
+{"id":"no-signal","kind":"unsupported","query":"rocket launch date","docs":["Oranges thrive in sunlight."],"source":null,"quote":null}
+{"id":"missing-entity","kind":"unsupported","query":"Silver cabinet key","docs":["Bronze cabinet key is at reception. Silver paint is stored upstairs."],"source":null,"quote":null}
+{"id":"wrong-place","kind":"unsupported","query":"Museum bridge toll","docs":["The museum is closed Tuesdays. The highway bridge toll is five dollars."],"source":null,"quote":null}
+{"id":"question-echo","kind":"unsupported","query":"Where is the atlas kiosk?","docs":["Where is the atlas kiosk?\nNo entry has been supplied."],"source":null,"quote":null}

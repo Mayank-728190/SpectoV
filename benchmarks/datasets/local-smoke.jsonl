@@ -1,0 +1,30 @@
+{"id":"arithmetic-1","category":"arithmetic","text":"(1 + 2) * 3","expected":"9"}
+{"id":"arithmetic-2","category":"arithmetic","text":"(2 + 2) * 3","expected":"12"}
+{"id":"arithmetic-3","category":"arithmetic","text":"(3 + 2) * 3","expected":"15"}
+{"id":"arithmetic-4","category":"arithmetic","text":"(4 + 2) * 3","expected":"18"}
+{"id":"arithmetic-5","category":"arithmetic","text":"(5 + 2) * 3","expected":"21"}
+{"id":"arithmetic-6","category":"arithmetic","text":"(6 + 2) * 3","expected":"24"}
+{"id":"arithmetic-7","category":"arithmetic","text":"(7 + 2) * 3","expected":"27"}
+{"id":"arithmetic-8","category":"arithmetic","text":"(8 + 2) * 3","expected":"30"}
+{"id":"arithmetic-9","category":"arithmetic","text":"(9 + 2) * 3","expected":"33"}
+{"id":"arithmetic-10","category":"arithmetic","text":"(10 + 2) * 3","expected":"36"}
+{"id":"arithmetic-11","category":"arithmetic","text":"(11 + 2) * 3","expected":"39"}
+{"id":"arithmetic-12","category":"arithmetic","text":"(12 + 2) * 3","expected":"42"}
+{"id":"arithmetic-13","category":"arithmetic","text":"(13 + 2) * 3","expected":"45"}
+{"id":"arithmetic-14","category":"arithmetic","text":"(14 + 2) * 3","expected":"48"}
+{"id":"arithmetic-15","category":"arithmetic","text":"(15 + 2) * 3","expected":"51"}
+{"id":"arithmetic-16","category":"arithmetic","text":"(16 + 2) * 3","expected":"54"}
+{"id":"arithmetic-17","category":"arithmetic","text":"(17 + 2) * 3","expected":"57"}
+{"id":"arithmetic-18","category":"arithmetic","text":"(18 + 2) * 3","expected":"60"}
+{"id":"arithmetic-19","category":"arithmetic","text":"(19 + 2) * 3","expected":"63"}
+{"id":"arithmetic-20","category":"arithmetic","text":"(20 + 2) * 3","expected":"66"}
+{"id":"arithmetic-21","category":"arithmetic","text":"(21 + 2) * 3","expected":"69"}
+{"id":"arithmetic-22","category":"arithmetic","text":"(22 + 2) * 3","expected":"72"}
+{"id":"arithmetic-23","category":"arithmetic","text":"(23 + 2) * 3","expected":"75"}
+{"id":"arithmetic-24","category":"arithmetic","text":"(24 + 2) * 3","expected":"78"}
+{"id":"document-city","category":"document","text":"NeuroRoute launch city","document":"NeuroRoute launch city is Pune.","expected":"NeuroRoute launch city is Pune."}
+{"id":"document-retention","category":"document","text":"retention period days","document":"The retention period is seven days.","expected":"The retention period is seven days."}
+{"id":"document-budget","category":"document","text":"budget dollars","document":"The budget is five dollars.","expected":"The budget is five dollars."}
+{"id":"missing-evidence","category":"abstention","text":"rocket launch date","document":"Oranges are orange.","expected_status":"abstained"}
+{"id":"unsupported-general","category":"abstention","text":"Who won the future election?","expected_status":"abstained"}
+{"id":"zero-division","category":"abstention","text":"1 / 0","expected_status":"abstained"}
